@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 
 import '../models/detected_item.dart';
-import '../services/scan_results_store.dart';
 import 'pdf_review_screen.dart';
 
 class PdfScanResultsScreen extends StatelessWidget {
@@ -11,18 +10,12 @@ class PdfScanResultsScreen extends StatelessWidget {
   final List<String> pageImagePaths;
   final List<DetectedItem> items;
 
-  PdfScanResultsScreen({
+  const PdfScanResultsScreen({
     super.key,
     required this.pdfPath,
     required this.pageImagePaths,
     required this.items,
-  }) {
-    // Save the latest PDF scan results.
-    ScanResultsStore.instance.recordScan(
-      items,
-      source: 'PDF Scan',
-    );
-  }
+  });
 
   String maskValue(String value) {
     if (value.length <= 4) {

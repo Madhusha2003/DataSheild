@@ -1,9 +1,9 @@
 
-# 🐞 Zer🐞Bug
+# Data Sheild
 ### ✨ Scan Smart. Detect Fast. Stay Protected!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D98B&center=true&vCenter=true&width=600&lines=Welcome+to+ZerBug+%F0%9F%90%9E;Smart+Scanning+Made+Simple;Discover.+Detect.+Explore.+%F0%9F%9A%80" alt="Animated Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D98B&center=true&vCenter=true&width=600&lines=Welcome+to+Data+Sheild;Smart+Scanning+Made+Simple;Discover.+Detect.+Explore.+%F0%9F%9A%80" alt="Animated Typing" />
 </p>
 
 <p align="center">
@@ -14,13 +14,13 @@
 
 ---
 
-## 🌟 About Zer🐞Bug
+## 🌟 About Data Sheild
 
-**Zer🐞Bug** is a smart and user-friendly mobile application designed to make scanning, detecting, and extracting information easier.
+**Data Sheild** is a smart and user-friendly mobile application designed to make scanning, detecting, and extracting information easier.
 
-Transform your smartphone into a powerful scanning companion! From images and PDF documents to text recognition, Zer🐞Bug brings useful scanning tools together in one application.
+Transform your smartphone into a powerful scanning companion! From images and PDF documents to text recognition, Data Sheild brings useful scanning tools together in one application.
 
-> 💚 Small Bug, Big Intelligence!
+> Scan smart. Keep personal data protected.
 
 ---
 
@@ -88,7 +88,7 @@ Transform your smartphone into a powerful scanning companion! From images and PD
 ## 📥 Download & Installation
 
 1. Go to the **Releases** section of this repository.
-2. Download the latest Zer🐞Bug APK.
+2. Download the latest Data Sheild APK.
 3. Open the APK on your Android device.
 4. Allow installation from the relevant source if Android asks.
 5. Install and enjoy! 🎉
@@ -103,7 +103,7 @@ To make scanning and information detection simple, accessible, and convenient fo
 
 ## 💚 Support the Project
 
-If you like Zer🐞Bug:
+If you like Data Sheild:
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
@@ -117,9 +117,9 @@ If you like Zer🐞Bug:
 </p>
 
 <p align="center">
-  <b>Made with 💚 by Team Zer🐞Bug</b>
+  <b>Made with 💚 by Team Data Sheild</b>
 </p>
 
 <p align="center">
-  ### 🐞 Zer🐞Bug – Small Bug, Big Intelligence! 🚀
+  ### Data Sheild – Scan smart. Stay protected! 🚀
 </p>

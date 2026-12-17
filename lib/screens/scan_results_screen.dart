@@ -1,24 +1,17 @@
 import 'package:flutter/material.dart';
 
 import '../models/detected_item.dart';
-import '../services/scan_results_store.dart';
 import 'review_screen.dart';
 
 class ScanResultsScreen extends StatelessWidget {
   final List<DetectedItem> items;
   final String imagePath;
 
-  ScanResultsScreen({
+  const ScanResultsScreen({
     super.key,
     required this.items,
     required this.imagePath,
-  }) {
-    // Save the latest image scan results.
-    ScanResultsStore.instance.recordScan(
-      items,
-      source: 'Image Scan',
-    );
-  }
+  });
 
   String maskValue(String value) {
     if (value.length <= 4) {

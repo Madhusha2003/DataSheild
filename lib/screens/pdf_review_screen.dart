@@ -62,7 +62,7 @@ class _PdfReviewScreenState extends State<PdfReviewScreen> {
                 ),
                 const SizedBox(height: 5),
                 const Text(
-                  'Select the information you want ZeroBug to protect.',
+                  'Select the information you want Data Sheild to protect.',
                   textAlign: TextAlign.center,
                 ),
               ],

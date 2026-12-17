@@ -212,7 +212,7 @@ class _HomeScreenState extends State<HomeScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Zer🐞Bug',
+                  'Data Sheild',
                   style: TextStyle(
                     fontSize: 21,
                     fontWeight: FontWeight.bold,
@@ -344,7 +344,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 color: const Color(0xFFE3F2FD),
                 iconColor: Colors.blue,
                 onTap: () {
-                  _openPage(ImageSelectionScreen());
+                  _openPage(const ImageSelectionScreen());
                 },
               ),
 
@@ -384,7 +384,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
               // PROTECTION CATEGORIES
               const Text(
-                'What ZeroBug Protects',
+                'What Data Sheild Protects',
                 style: TextStyle(
                   fontSize: 21,
                   fontWeight: FontWeight.bold,

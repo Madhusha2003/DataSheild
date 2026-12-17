@@ -3,6 +3,7 @@ import 'package:image_picker/image_picker.dart';
 
 import '../services/ocr_service.dart';
 import '../services/detection_service.dart';
+import '../services/scan_results_store.dart';
 import 'scan_results_screen.dart';
 
 class QuickScanScreen extends StatefulWidget {
@@ -72,6 +73,11 @@ class _QuickScanScreenState extends State<QuickScanScreen> {
 
       if (!mounted) return;
 
+      ScanResultsStore.instance.recordScan(
+        results,
+        source: 'Image Scan',
+      );
+
       // Open the existing image scan results screen.
       Navigator.pushReplacement(
         context,
@@ -123,7 +129,7 @@ class _QuickScanScreenState extends State<QuickScanScreen> {
               ),
               const SizedBox(height: 28),
               const Text(
-                'ZeroBug Quick Scan',
+                'Data Sheild Quick Scan',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 25,

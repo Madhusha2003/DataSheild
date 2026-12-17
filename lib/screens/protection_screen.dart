@@ -289,7 +289,7 @@ class _ProtectionScreenState extends State<ProtectionScreen> {
                       ),
                       const SizedBox(height: 6),
                       const Text(
-                        'ZeroBug has automatically marked detected information. You can also draw additional areas.',
+                        'Data Sheild has automatically marked detected information. You can also draw additional areas.',
                         style: TextStyle(
                           fontSize: 14,
                           color: Colors.black54,

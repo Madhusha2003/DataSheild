@@ -5,6 +5,7 @@ import 'package:image_picker/image_picker.dart';
 
 import '../services/ocr_service.dart';
 import '../services/detection_service.dart';
+import '../services/scan_results_store.dart';
 import 'scan_results_screen.dart';
 
 class ImageSelectionScreen extends StatefulWidget {
@@ -61,6 +62,11 @@ class _ImageSelectionScreenState extends State<ImageSelectionScreen> {
       );
 
       if (!mounted) return;
+
+      ScanResultsStore.instance.recordScan(
+        results,
+        source: 'Image Scan',
+      );
 
       Navigator.push(
         context,

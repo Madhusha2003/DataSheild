@@ -103,7 +103,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
         return AlertDialog(
           title: const Text('Delete Protected Image?'),
           content: const Text(
-            'This will permanently delete this protected copy from ZeroBug.',
+            'This will permanently delete this protected copy from Data Sheild.',
           ),
           actions: [
             TextButton(

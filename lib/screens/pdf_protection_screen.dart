@@ -353,7 +353,7 @@ class _PdfProtectionScreenState extends State<PdfProtectionScreen> {
                 onPressed: () async {
                   await Share.shareXFiles(
                     [XFile(outputFile.path)],
-                    text: 'Protected PDF created with ZeroBug',
+                    text: 'Protected PDF created with Data Sheild',
                   );
                 },
                 icon: const Icon(Icons.share),

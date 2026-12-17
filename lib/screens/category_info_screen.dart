@@ -36,7 +36,7 @@ class ProtectionCategory {
     description: 'Identity information',
     explanation: 'Identity information can be used to identify a person. '
         'Sharing identity numbers publicly may expose you to identity theft.',
-    detects: 'ZeroBug currently checks for Sri Lankan old NIC numbers '
+    detects: 'Data Sheild currently checks for Sri Lankan old NIC numbers '
         'and possible 12-digit new NIC numbers.',
     limitation: 'Passport-number detection is not currently implemented. '
         'Passport protection can be added in a future update.',
@@ -52,7 +52,7 @@ class ProtectionCategory {
     explanation: 'Bank and payment information should be kept private. '
         'Exposing account or card numbers can increase the risk of financial fraud.',
     detects:
-        'ZeroBug checks for possible bank account numbers and payment card numbers '
+        'Data Sheild checks for possible bank account numbers and payment card numbers '
         'when relevant labels such as account number, credit card or debit card are present.',
     limitation:
         'These are pattern-based detections. Always verify the results manually.',
@@ -69,7 +69,7 @@ class ProtectionCategory {
         'Passwords, PINs and one-time verification codes can give others access '
         'to your accounts. Never share them publicly.',
     detects:
-        'ZeroBug checks for password and PIN labels, and OTP or verification-code '
+        'Data Sheild checks for password and PIN labels, and OTP or verification-code '
         'labels with nearby number sequences.',
     limitation:
         'Detection depends on recognizable words and patterns in the scanned content.',
@@ -84,7 +84,7 @@ class ProtectionCategory {
     description: 'Residential and personal locations',
     explanation: 'A home or residential address can reveal where you live. '
         'Be careful when sharing documents containing personal location details.',
-    detects: 'ZeroBug checks for lines containing labels such as address, '
+    detects: 'Data Sheild checks for lines containing labels such as address, '
         'residential address or home address.',
     limitation:
         'An address written without one of these labels may not be detected.',
@@ -106,7 +106,7 @@ class CategoryInfoScreen extends StatelessWidget {
     Widget screen;
 
     if (option == 0) {
-      screen = ImageSelectionScreen();
+      screen = const ImageSelectionScreen();
     } else if (option == 1) {
       screen = const pdf.PdfSelectionScreen();
     } else {
@@ -266,7 +266,7 @@ class CategoryInfoScreen extends StatelessWidget {
             const SizedBox(height: 8),
             _infoCard(category.explanation),
             const SizedBox(height: 20),
-            _sectionTitle('What ZeroBug detects'),
+            _sectionTitle('What Data Sheild detects'),
             const SizedBox(height: 8),
             _infoCard(category.detects),
             const SizedBox(height: 12),

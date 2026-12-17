@@ -8,6 +8,7 @@ import 'package:pdfx/pdfx.dart';
 import '../models/detected_item.dart';
 import '../services/ocr_service.dart';
 import '../services/detection_service.dart';
+import '../services/scan_results_store.dart';
 import 'pdf_scan_results_screen.dart';
 
 class PdfSelectionScreen extends StatefulWidget {
@@ -145,6 +146,11 @@ class _PdfSelectionScreenState extends State<PdfSelectionScreen> {
 
       if (!mounted) return;
 
+      ScanResultsStore.instance.recordScan(
+        allDetectedItems,
+        source: 'PDF Scan',
+      );
+
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(
@@ -208,7 +214,7 @@ class _PdfSelectionScreenState extends State<PdfSelectionScreen> {
             ),
             const SizedBox(height: 10),
             Text(
-              'ZeroBug will scan every page and identify sensitive information such as NIC numbers, phone numbers, email addresses and bank details.',
+              'Data Sheild will scan every page and identify sensitive information such as NIC numbers, phone numbers, email addresses and bank details.',
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 15,

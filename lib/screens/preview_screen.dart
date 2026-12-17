@@ -85,8 +85,8 @@ class _PreviewScreenState extends State<PreviewScreen> {
     try {
       await Share.shareXFiles(
         [XFile(widget.imagePath)],
-        text: 'Protected using ZeroBug.',
-        subject: 'ZeroBug Protected Image',
+        text: 'Protected using Data Sheild.',
+        subject: 'Data Sheild Protected Image',
       );
     } catch (error) {
       if (!mounted) return;

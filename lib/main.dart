@@ -38,7 +38,7 @@ class ZeroBugApp extends StatelessWidget {
               );
 
         return MaterialApp(
-          title: 'Zer🐞Bug',
+          title: 'Data Sheild',
           debugShowCheckedModeBanner: false,
 
           // Localization configuration
@@ -190,7 +190,7 @@ class _SplashScreenState extends State<SplashScreen>
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                // ZeroBug Logo
+                // App logo
                 Image.asset(
                   'assets/icon/app_icon.png',
                   width: 175,
@@ -202,7 +202,7 @@ class _SplashScreenState extends State<SplashScreen>
 
                 // App Name
                 const Text(
-                  'Zer🐞Bug',
+                  'Data Sheild',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 36,

@@ -47,7 +47,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 ),
                 const SizedBox(height: 8),
                 const Text(
-                  'Choose the information you want ZeroBug to protect.',
+                  'Choose the information you want Data Sheild to protect.',
                   style: TextStyle(fontSize: 15, color: Colors.black54),
                 ),
                 const SizedBox(height: 18),

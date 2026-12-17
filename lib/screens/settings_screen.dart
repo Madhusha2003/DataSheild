@@ -45,7 +45,7 @@ class SettingsScreen extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Zer🐞Bug',
+                              'Data Sheild',
                               style: TextStyle(
                                 fontSize: 22,
                                 fontWeight: FontWeight.bold,
@@ -98,38 +98,34 @@ class SettingsScreen extends StatelessWidget {
                           'Choose a comfortable reading size.',
                         ),
                       ),
-                      RadioListTile<double>(
-                        title: const Text('Small'),
-                        subtitle: const Text('Standard text size'),
-                        value: 1.0,
+                      RadioGroup<double>(
                         groupValue: settings.textScale,
                         onChanged: (value) {
                           if (value != null) {
                             settings.setTextScale(value);
                           }
                         },
-                      ),
-                      RadioListTile<double>(
-                        title: const Text('Medium'),
-                        subtitle: const Text('Slightly larger text'),
-                        value: 1.15,
-                        groupValue: settings.textScale,
-                        onChanged: (value) {
-                          if (value != null) {
-                            settings.setTextScale(value);
-                          }
-                        },
-                      ),
-                      RadioListTile<double>(
-                        title: const Text('Large'),
-                        subtitle: const Text('Larger text for easier reading'),
-                        value: 1.3,
-                        groupValue: settings.textScale,
-                        onChanged: (value) {
-                          if (value != null) {
-                            settings.setTextScale(value);
-                          }
-                        },
+                        child: const Column(
+                          children: [
+                            RadioListTile<double>(
+                              title: Text('Small'),
+                              subtitle: Text('Standard text size'),
+                              value: 1.0,
+                            ),
+                            RadioListTile<double>(
+                              title: Text('Medium'),
+                              subtitle: Text('Slightly larger text'),
+                              value: 1.15,
+                            ),
+                            RadioListTile<double>(
+                              title: Text('Large'),
+                              subtitle: Text(
+                                'Larger text for easier reading',
+                              ),
+                              value: 1.3,
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
@@ -176,7 +172,7 @@ class SettingsScreen extends StatelessWidget {
                     color: Color(0xFF176B87),
                   ),
                   title: Text(
-                    'How ZeroBug protects you',
+                    'How Data Sheild protects you',
                     style: TextStyle(fontWeight: FontWeight.bold),
                   ),
                   subtitle: Text(
@@ -189,7 +185,7 @@ class SettingsScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'ZeroBug scans selected images to identify '
+                            'Data Sheild scans selected images to identify '
                             'possible sensitive information.',
                           ),
                           SizedBox(height: 10),
@@ -234,7 +230,7 @@ class SettingsScreen extends StatelessWidget {
                     color: Color(0xFF176B87),
                   ),
                   title: const Text(
-                    'About ZeroBug',
+                    'About Data Sheild',
                     style: TextStyle(fontWeight: FontWeight.bold),
                   ),
                   subtitle: const Text(
@@ -244,7 +240,7 @@ class SettingsScreen extends StatelessWidget {
                   onTap: () {
                     showAboutDialog(
                       context: context,
-                      applicationName: 'ZeroBug',
+                      applicationName: 'Data Sheild',
                       applicationVersion: '1.0.0',
                       applicationIcon: const Icon(
                         Icons.shield_outlined,
@@ -253,7 +249,7 @@ class SettingsScreen extends StatelessWidget {
                       ),
                       children: const [
                         Text(
-                          'ZeroBug is a senior-friendly personal '
+                          'Data Sheild is a senior-friendly personal '
                           'information protection application. It helps '
                           'users identify sensitive information in images '
                           'and protect it before sharing.',
@@ -268,7 +264,7 @@ class SettingsScreen extends StatelessWidget {
 
               const Center(
                 child: Text(
-                  'Made with care by Team ZeroBug',
+                  'Made with care by Team Data Sheild',
                   style: TextStyle(color: Colors.grey),
                 ),
               ),

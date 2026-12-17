@@ -1,5 +1,3 @@
-import 'dart:ui' show Rect;
-
 import 'package:flutter/material.dart';
 
 import '../models/detected_item.dart';
@@ -48,7 +46,7 @@ class _TextScanScreenState extends State<TextScanScreen> {
           )
           .toList();
 
-      // Use existing ZeroBug detection engine.
+      // Use the existing detection engine.
       final List<DetectedItem> detectedItems =
           DetectionService().detectSensitiveData(lines);
 
@@ -61,6 +59,10 @@ class _TextScanScreenState extends State<TextScanScreen> {
             items: detectedItems,
           ),
         ),
+      );
+      ScanResultsStore.instance.recordScan(
+        detectedItems,
+        source: 'Text Scan',
       );
     } catch (e) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -112,7 +114,7 @@ class _TextScanScreenState extends State<TextScanScreen> {
               const SizedBox(height: 8),
               const Text(
                 'Paste or type your text below. '
-                'ZeroBug will check it for sensitive information.',
+                'Data Sheild will check it for sensitive information.',
                 style: TextStyle(
                   fontSize: 15,
                   color: Colors.grey,
@@ -178,16 +180,10 @@ class _TextScanScreenState extends State<TextScanScreen> {
 class TextScanResultsScreen extends StatelessWidget {
   final List<DetectedItem> items;
 
-  TextScanResultsScreen({
+  const TextScanResultsScreen({
     super.key,
     required this.items,
-  }) {
-    // Save the latest text scan results.
-    ScanResultsStore.instance.recordScan(
-      items,
-      source: 'Text Scan',
-    );
-  }
+  });
 
   String _maskValue(String value) {
     if (value.length <= 4) {
